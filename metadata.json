@@ -1,0 +1,5 @@
+{
+  "name": "Artistic Visionary: Image-to-Prompt Studio",
+  "description": "A high-fidelity prompt engineering tool for art curators and digital artists. Upload an image to generate hyper-detailed reconstruction prompts with strict character budget constraints.",
+  "requestFramePermissions": []
+}
